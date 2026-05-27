@@ -1,6 +1,6 @@
 # 👋 Halo Semua, Selamat Datang di Github Baru Aku
 
-Perkenalkan aku **Kun / cyberzah** 🚀  
+Perkenalkan aku ** cyberzah** 🚀  
 Github ini dibuat buat belajar, berbagi tools, eksperimen, dan bikin project cyber & fullstack yang berguna.
 
 Nanti kalian bisa pakai berbagai hasil karya dari aku secara gratis 🔥  
